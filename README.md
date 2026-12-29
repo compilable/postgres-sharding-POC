@@ -1,4 +1,4 @@
-# postgres-sharding-lab
+# postgres-sharding POC
 
 A small sharding layer for Postgres, built to learn the database table sharding.
 
